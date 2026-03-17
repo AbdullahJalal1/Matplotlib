@@ -1,0 +1,27 @@
+Importing Matplotlib: import matplotlib.pyplot as plt
+
+Functions In Matplotlib:
+
+🔹 Plotting
+plot() – Line plot
+scatter() – Scatter plot
+bar() – Bar chart
+hist() – Histogram
+pie() – Pie chart
+
+🔹 Figure & Axes
+figure() – Create a new figure
+subplots() – Create figure and subplots
+subplot() – Create a single subplot
+
+🔹 Customization
+title() – Set plot title
+xlabel() – X-axis label
+ylabel() – Y-axis label
+legend() – Add a legend
+grid() – Show/hide grid
+xlim() / ylim() – Set axis limits
+
+🔹 Display & Save
+show() – Display the plot
+savefig() – Save the plot to file
